@@ -130,7 +130,21 @@
   }
 
   // ---------- Pdf maken ----------
+  // pdf-lib pas laden wanneer er een pdf gemaakt wordt (snellere eerste paginaweergave).
+  var libPromise = null;
+  function loadPdfLib() {
+    if (root.PDFLib) return Promise.resolve();
+    if (!libPromise) libPromise = new Promise(function (ok, fail) {
+      var sc = document.createElement('script');
+      sc.src = (root.WGV_CONFIG || {}).pdfLibUrl || 'vendor/pdf-lib.min.js';
+      sc.onload = function () { ok(); };
+      sc.onerror = function () { libPromise = null; fail(new Error('Kon pdf-lib niet laden.')); };
+      document.head.appendChild(sc);
+    });
+    return libPromise;
+  }
   async function buildPdf(data, opts) {
+    await loadPdfLib();
     var L = root.PDFLib; opts = opts || {};
     data = data || { text: {}, btn: {} };
     var doc = await L.PDFDocument.load(await getTemplate());
@@ -188,7 +202,7 @@
 
   root.WGV = {
     parseEur: parseEur, fmtEur: fmtEur, fmtDate: fmtDate, safeText: safeText, nf: nf,
-    getTemplate: getTemplate, buildPdf: buildPdf, hasKantoor: hasKantoor, kantoorLines: kantoorLines,
+    loadPdfLib: loadPdfLib, getTemplate: getTemplate, buildPdf: buildPdf, hasKantoor: hasKantoor, kantoorLines: kantoorLines,
     TITLE: TITLE, pdfName: pdfName, docName: docName, todayNl: todayNl, slug: slug, download: download, escapeHtml: escapeHtml
   };
 })(window);

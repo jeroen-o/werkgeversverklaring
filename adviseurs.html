@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Werkgeversverklaring met eigen logo en kantoorgegevens | Voor hypotheekadviseurs</title>
-<meta name="description" content="Voor hypotheekadviseurs: download de werkgeversverklaring (model NHG 2027) met je eigen logo, adres, telefoonnummer, e-mail en website. Of zet het invulformulier op je eigen website.">
+<title>Werkgeversverklaring met eigen logo | Voor adviseurs</title>
+<meta name="description" content="Voor hypotheekadviseurs: de werkgeversverklaring (NHG 2027) met je eigen logo en kantoorgegevens als pdf, of als formulier op je eigen website.">
 <link rel="canonical" href="https://werkgeversverklaring.nl/adviseurs.html">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#1D2632">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:site_name" content="werkgeversverklaring.nl">
-<meta property="og:title" content="Werkgeversverklaring met eigen logo en kantoorgegevens | Voor hypotheekadviseurs">
-<meta property="og:description" content="Voor hypotheekadviseurs: download de werkgeversverklaring (model NHG 2027) met je eigen logo, adres, telefoonnummer, e-mail en website. Of zet het invulformulier op je eigen website.">
+<meta property="og:title" content="Werkgeversverklaring met eigen logo | Voor adviseurs">
+<meta property="og:description" content="Voor hypotheekadviseurs: de werkgeversverklaring (NHG 2027) met je eigen logo en kantoorgegevens als pdf, of als formulier op je eigen website.">
 <meta property="og:url" content="https://werkgeversverklaring.nl/adviseurs.html">
 <meta property="og:image" content="https://werkgeversverklaring.nl/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Werkgeversverklaring online invullen – model NHG 2027">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Werkgeversverklaring met eigen logo en kantoorgegevens | Voor hypotheekadviseurs">
-<meta name="twitter:description" content="Voor hypotheekadviseurs: download de werkgeversverklaring (model NHG 2027) met je eigen logo, adres, telefoonnummer, e-mail en website. Of zet het invulformulier op je eigen website.">
+<meta name="twitter:title" content="Werkgeversverklaring met eigen logo | Voor adviseurs">
+<meta name="twitter:description" content="Voor hypotheekadviseurs: de werkgeversverklaring (NHG 2027) met je eigen logo en kantoorgegevens als pdf, of als formulier op je eigen website.">
 <meta name="twitter:image" content="https://werkgeversverklaring.nl/assets/og-image.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
@@ -279,7 +279,7 @@ pre.snip{margin:0;background:var(--ink);color:#E3E8EF;border-radius:10px;padding
       <p>Zo komt je kantoorkop op de pdf.</p>
       <div class="paper" id="paper">
         <div class="pv-head"><span class="pv-logo" id="pv-logo"></span><span class="pv-txt" id="pv-txt"></span></div>
-        <img class="pv-model" src="assets/model-preview.png" alt="Model werkgeversverklaring NHG, verkleind">
+        <img class="pv-model" src="assets/model-preview.png" width="596" height="842" alt="Model werkgeversverklaring NHG, verkleind">
       </div>
     </aside>
   </div>
@@ -346,8 +346,8 @@ pre.snip{margin:0;background:var(--ink);color:#E3E8EF;border-radius:10px;padding
   </div>
 </footer>
 
-<script src="vendor/pdf-lib.min.js"></script>
 <script src="assets/wgv-lib.js"></script>
+<script>(function(){var go=function(){window.WGV&&WGV.loadPdfLib().catch(function(){});["pointerdown","keydown","focusin"].forEach(function(e){removeEventListener(e,go,true)});};["pointerdown","keydown","focusin"].forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});})();</script>
 <script>
 (function(){
   'use strict';
@@ -369,7 +369,7 @@ pre.snip{margin:0;background:var(--ink);color:#E3E8EF;border-radius:10px;padding
     var k = kantoor(), lines = W.kantoorLines(k);
     $('pv-txt').innerHTML = (k.naam ? '<b>'+W.escapeHtml(k.naam)+'</b>' : '<b style="color:#AAB8CB">Naam kantoor</b>') +
       lines.map(function(l){ return W.escapeHtml(l); }).join('<br>');
-    $('pv-logo').innerHTML = logo ? '<img alt="" src="'+logo+'">' : '';
+    $('pv-logo').innerHTML = logo ? '<img alt="" width="180" height="60" src="'+logo+'">' : '';
     $('paper').style.setProperty('--pv-accent', k.accent);
     $('accent-code').textContent = k.accent.toUpperCase();
   }
