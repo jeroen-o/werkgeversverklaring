@@ -13,6 +13,15 @@ Aangeboden door Blinqx Verzekering & Hypotheek, Hullenbergweg 109, 1101 CL Amste
 - [Blanco model werkgeversverklaring NHG 2027 (pdf)](https://werkgeversverklaring.nl/assets/werkgeversverklaring-nhg-2027.pdf): invulbaar pdf-formulier.
 - [Volledige tekst voor AI-assistenten](https://werkgeversverklaring.nl/llms-full.txt): aandachtspunten, veelgestelde vragen en disclaimer.
 
+## Meer tools van Blinqx Verzekering & Hypotheek
+
+- [PandWise.nl](https://pandwise.nl)
+- [Hypotheekcijfer.nl](https://hypotheekcijfer.nl)
+- [Woningcijfer.nl](https://woningcijfer.nl)
+- [Klimaatcijfer.nl](https://klimaatcijfer.nl)
+- [Funderingscijfer.nl](https://funderingscijfer.nl)
+- [eBlinqx Hypotheek](https://verzekeringhypotheek.blinqx.tech/oplossingen/eblinqx/hypotheek): complete hypotheeksoftware voor adviseurs
+
 ## Kernpunten
 
 - Gratis, zonder account.
