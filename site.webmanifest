@@ -1,0 +1,14 @@
+{
+  "name": "werkgeversverklaring.nl",
+  "short_name": "Werkgeversverklaring",
+  "description": "Werkgeversverklaring (model NHG 2027) online invullen en downloaden als pdf.",
+  "lang": "nl",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F4F6F9",
+  "theme_color": "#1D2632",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

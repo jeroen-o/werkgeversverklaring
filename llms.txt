@@ -1,0 +1,18 @@
+# werkgeversverklaring.nl
+
+> Gratis online tool om de werkgeversverklaring (model NHG 2027) in te vullen en direct als ingevulde pdf te downloaden. Bedoeld voor werkgevers, werknemers en hypotheekadviseurs in Nederland. De pdf wordt in de browser gemaakt; ingevulde gegevens worden niet verstuurd of opgeslagen.
+
+Een werkgeversverklaring is een verklaring waarin de werkgever het dienstverband en het inkomen van een werknemer bevestigt. Geldverstrekkers gebruiken hem bij een hypotheekaanvraag. Deze site gebruikt het model werkgeversverklaring van Nationale Hypotheek Garantie (NHG) en is niet verbonden aan NHG. Aangeboden door Blinqx Verzekering & Hypotheek, Hullenbergweg 109, 1101 CL Amsterdam, telefoon 020 - 758 21 11.
+
+## Pagina's
+
+- [Werkgeversverklaring online invullen](https://werkgeversverklaring.nl/): formulier, uitleg per doelgroep (werkgever, werknemer, intermediair), aandachtspunten bij het invullen, veelgestelde vragen en disclaimer.
+- [Voor adviseurs](https://werkgeversverklaring.nl/adviseurs.html): de werkgeversverklaring met eigen logo en kantoorgegevens als pdf, of het invulformulier als los HTML-bestand voor de eigen website.
+- [Blanco model werkgeversverklaring NHG 2027 (pdf)](https://werkgeversverklaring.nl/assets/werkgeversverklaring-nhg-2027.pdf): invulbaar pdf-formulier.
+
+## Kernpunten
+
+- Gratis, zonder account.
+- Het formulier volgt de onderdelen van het NHG-model: gegevens werkgever en werknemer, aard van het dienstverband, verklaring voortzetting dienstverband (bij tijdelijk contract), inkomen, leningen en loonbeslag, ondertekening.
+- De gedownloade pdf blijft invulbaar en wordt door de werkgever ondertekend.
+- De werkgever is verantwoordelijk voor de juistheid van de gegevens. Geldverstrekkers bepalen welke versie en vorm zij accepteren.

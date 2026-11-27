@@ -27,7 +27,6 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 nav.top{display:flex;gap:22px;font-size:.95rem;font-weight:600}
 nav.top a{color:#E3E8EF;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
 nav.top a:hover{color:#fff;border-bottom-color:var(--yellow)}
-@media (max-width:700px){nav.top{display:none}}
 
 /* Hero */
 .hero{background:linear-gradient(180deg,var(--ink) 0,var(--ink) 240px,var(--bg) 240px);padding:30px 0 8px}
@@ -186,4 +185,17 @@ footer.site .legal{border-top:1px solid #34404F;margin-top:26px;padding-top:16px
 .btn-adv:hover{background:var(--yellow-2)}
 .btn-adv svg{width:18px;height:18px}
 nav.top a[aria-current="page"]{color:#fff;border-bottom-color:var(--yellow)}
-@media (max-width:420px){.btn-adv span{display:none}}
+@media (max-width:480px){.btn-adv .lg-adv{display:none}.btn-adv{padding:8px 14px}}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--yellow);color:var(--on-accent);padding:10px 16px;border-radius:999px;font-weight:700}
+.skip:focus{left:16px}
+code{font-size:.9em}
+
+@media (max-width:700px){
+  header.site .wrap{flex-wrap:wrap;row-gap:0;padding-top:10px}
+  .nav-wrap{display:contents}
+  .logo{order:1}
+  .btn-adv{order:2}
+  nav.top{order:3;width:100%;overflow-x:auto;gap:20px;padding:6px 0 10px;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.top::-webkit-scrollbar{display:none}
+  .mini-btn{min-height:32px;padding:4px 12px}
+}
