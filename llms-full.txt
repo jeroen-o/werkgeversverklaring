@@ -1,0 +1,114 @@
+# werkgeversverklaring.nl
+
+> Gratis online tool om de werkgeversverklaring (model NHG 2027, bijlage 4 bij de Voorwaarden & Normen NHG 2027) in te vullen en direct als ingevulde pdf te downloaden. Voor werkgevers, werknemers en hypotheekadviseurs in Nederland. De pdf wordt in de browser gemaakt; ingevulde gegevens worden niet verstuurd of opgeslagen.
+
+Een werkgeversverklaring is een verklaring waarin de werkgever het dienstverband en het inkomen van een werknemer bevestigt. Geldverstrekkers gebruiken hem bij een hypotheekaanvraag. Deze site gebruikt het model werkgeversverklaring van Nationale Hypotheek Garantie (NHG) en is niet verbonden aan NHG. Onderaan het formulier staat zowel de versieaanduiding van NHG als de regel "Model werkgeversverklaring NHG 2027 – bijlage 4 Voorwaarden & Normen 2027".
+
+Aangeboden door Blinqx Verzekering & Hypotheek, Hullenbergweg 109, 1101 CL Amsterdam, telefoon 020 - 758 21 11, https://verzekeringhypotheek.blinqx.tech.
+
+## Pagina's
+
+- [Werkgeversverklaring online invullen](https://werkgeversverklaring.nl/): formulier, uitleg per doelgroep (werkgever, werknemer, intermediair), aandachtspunten bij het invullen, veelgestelde vragen en disclaimer.
+- [Voor adviseurs](https://werkgeversverklaring.nl/adviseurs.html): de werkgeversverklaring met eigen logo en kantoorgegevens (adres, telefoon, e-mail, website) als pdf, of het invulformulier als los HTML-bestand voor de eigen website.
+- [Blanco model werkgeversverklaring NHG 2027 (pdf)](https://werkgeversverklaring.nl/assets/werkgeversverklaring-nhg-2027.pdf): invulbaar pdf-formulier.
+- [Volledige tekst voor AI-assistenten](https://werkgeversverklaring.nl/llms-full.txt): aandachtspunten, veelgestelde vragen en disclaimer.
+
+## Kernpunten
+
+- Gratis, zonder account.
+- Het formulier volgt de onderdelen van het NHG-model: gegevens werkgever en werknemer, aard van het dienstverband, verklaring voortzetting dienstverband (bij tijdelijk contract), inkomen, leningen en loonbeslag, ondertekening.
+- De download heet "Werkgeversverklaring model NHG 2027 - [naam werknemer] - [datum].pdf", blijft invulbaar en wordt door de werkgever ondertekend.
+- Hypotheekadviseurs kunnen het model met eigen kantoorkop downloaden of het formulier op hun eigen website zetten.
+- De werkgever is verantwoordelijk voor de juistheid van de gegevens. Geldverstrekkers bepalen welke versie en vorm zij accepteren.
+
+## Zo werkt het
+
+1. De werkgever (of werknemer) vult de gegevens in het online formulier in.
+2. Download het model werkgeversverklaring NHG 2027 met alle gegevens erin als pdf.
+3. De werkgever controleert en ondertekent de verklaring en geeft het origineel aan de werknemer, die het aan de hypotheekadviseur geeft.
+
+## Aandachtspunten bij het invullen
+
+### Algemeen
+- Eén persoon vult de verklaring in en ondertekent hem.
+- Beantwoord elke vraag en vink bij elke keuze een vakje aan, ook als het antwoord ‘nee’ is.
+- Geen doorhalingen of correcties op de geprinte versie. Fout gemaakt? Pas het formulier aan en download een nieuwe pdf.
+- Onderteken met één pen, bij voorkeur met blauwe inkt.
+
+### Gegevens werkgever
+- Vul de volledige statutaire naam in, niet de handelsnaam.
+- De postcode moet bij het opgegeven adres horen (postbus of vestiging).
+
+### Gegevens werknemer
+- Datum in dienst en functie moeten exact overeenkomen met de arbeidsovereenkomst en de loonstrook.
+
+### Aard van het dienstverband
+- Bij een tijdelijk contract moeten begin- en einddatum overeenkomen met de arbeidsovereenkomst.
+- Vul dan ook de verklaring voortzetting dienstverband in en laat die apart ondertekenen.
+
+### Bruto jaarsalaris en parttime
+- Bruto jaarsalaris = 12 × het maandsalaris op de loonstrook, of 13 × bij een 4-wekensalaris.
+- Parttimer: vul het werkelijke parttime salaris in, niet het fulltime bedrag.
+- Toekomstige salarisverhoging: bevestig op briefpapier van de werkgever de ingangsdatum en dat de verhoging onherroepelijk is.
+
+### Vakantietoeslag
+- Volgens de arbeidsovereenkomst, vaak 8% van het bruto jaarsalaris.
+- Bij vakantiebonnen of een tijdspaarfonds: de totale waarde over de afgelopen 12 maanden.
+
+### Onregelmatigheid, provisie en overwerk
+- Alleen als het structureel is: vul het totaalbedrag over de afgelopen 12 maanden in.
+
+### 13e maand en eindejaarsuitkering
+- Telt alleen mee als die onvoorwaardelijk in de arbeidsovereenkomst is vastgelegd.
+
+### Overig inkomen
+- Ook overig inkomen moet structureel zijn. Vul het bedrag over de afgelopen 12 maanden in.
+
+### Leningen en loonbeslag
+- Meestal niet van toepassing, maar beantwoord de vragen altijd.
+- Een fiets- of pc-plan via de werkgever geldt ook als onderhandse lening.
+
+### Ondertekening
+- Vermeld naam, plaats en datum bij de handtekening.
+- Geef een contactpersoon en telefoonnummer op voor verificatie door de geldverstrekker.
+
+## Veelgestelde vragen
+
+### Wat is een werkgeversverklaring?
+Met een werkgeversverklaring bevestigt je werkgever je dienstverband en inkomen. Hypotheekverstrekkers gebruiken hem om te bepalen hoeveel je kunt lenen. Het model op deze site is het standaardmodel van de Nationale Hypotheek Garantie (NHG).
+
+### Wie vult de werkgeversverklaring in?
+De werkgever is verantwoordelijk voor de inhoud en ondertekent de verklaring. Vaak bereidt de werknemer of de hypotheekadviseur hem voor, waarna de werkgever controleert en tekent.
+
+### Worden mijn gegevens opgeslagen?
+Nee. De pdf wordt in je eigen browser gemaakt. Er gaat niets naar een server en er wordt niets bewaard. Ververs of sluit je de pagina, dan is het formulier leeg.
+
+### Hoe oud mag een werkgeversverklaring zijn?
+Dat verschilt per geldverstrekker. Een werkgeversverklaring mag bij de hypotheekaanvraag meestal niet ouder zijn dan drie maanden. Check de actuele eisen bij je adviseur of geldverstrekker.
+
+### Kan ik de pdf na het downloaden nog aanpassen?
+Ja. De gedownloade pdf blijft invulbaar, zodat de werkgever nog iets kan corrigeren en digitaal kan ondertekenen.
+
+### Is de werkgeversverklaring gratis?
+Ja. Online invullen en downloaden als pdf is gratis en zonder account. Ook het blanco model kun je gratis downloaden.
+
+### Welke versie van de werkgeversverklaring moet ik gebruiken?
+Op deze site vind je het model werkgeversverklaring NHG 2027, bijlage 4 bij de Voorwaarden & Normen NHG 2027. Onderaan het formulier staat ook de versieaanduiding van NHG zelf. Geldverstrekkers bepalen zelf welke versie zij accepteren. Vraag bij twijfel je hypotheekadviseur of geldverstrekker welke versie nodig is.
+
+### Wat is het verschil met een IBL-toets?
+Bij de Inkomensbepaling Loondienst (IBL) wordt het inkomen bepaald op basis van gegevens van UWV in plaats van met een werkgeversverklaring. Of je een werkgeversverklaring of een IBL nodig hebt, hangt af van je situatie en je geldverstrekker. Je hypotheekadviseur weet welke methode van toepassing is.
+
+### Mag de werkgeversverklaring digitaal worden ondertekend?
+De gedownloade pdf blijft invulbaar en kan digitaal worden ondertekend. Niet elke geldverstrekker accepteert een digitale handtekening. Check dit vooraf bij je adviseur; anders print je de pdf en onderteken je met de hand.
+
+### Ik ben hypotheekadviseur. Kan ik de werkgeversverklaring met mijn eigen logo aanbieden?
+Ja. Op de pagina voor adviseurs download je het model met je logo en kantoorgegevens, of een HTML-bestand met het invulformulier voor je eigen website.
+
+## Disclaimer
+
+- Verantwoordelijkheid voor de inhoud. De werkgever is verantwoordelijk voor de juistheid en volledigheid van de gegevens in de werkgeversverklaring en ondertekent die. werkgeversverklaring.nl controleert de ingevulde gegevens niet.
+- Geen advies. De informatie en aandachtspunten op deze site zijn algemeen van aard en geen hypotheek-, juridisch of fiscaal advies. Neem voor je persoonlijke situatie contact op met je hypotheekadviseur.
+- Versie en acceptatie. Geldverstrekkers en NHG kunnen eisen stellen aan de versie en vorm van de werkgeversverklaring. Er is geen garantie dat een op deze site ingevulde verklaring door een geldverstrekker wordt geaccepteerd. Controleer bij je adviseur of geldverstrekker welke versie vereist is.
+- Aansprakelijkheid. Hoewel deze site met zorg is samengesteld, aanvaardt Blinqx Verzekering & Hypotheek geen aansprakelijkheid voor schade die voortvloeit uit het gebruik van deze site, het model of de gemaakte pdf, of uit het tijdelijk niet beschikbaar zijn van de site. Aan de inhoud kunnen geen rechten worden ontleend.
+- Privacy. De pdf wordt in je eigen browser gemaakt. Ingevulde gegevens worden niet naar een server verstuurd en niet opgeslagen.
+- Externe links. Voor de inhoud van websites waarnaar wordt verwezen, is Blinqx Verzekering & Hypotheek niet verantwoordelijk.
