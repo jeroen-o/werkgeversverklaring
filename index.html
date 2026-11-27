@@ -5,170 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Werkgeversverklaring online invullen | werkgeversverklaring.nl</title>
 <meta name="description" content="Vul de model werkgeversverklaring (NHG) online in en download hem direct als ingevulde pdf. Gratis, zonder account. Je gegevens verlaten je browser niet.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2a4a'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%23f28c00' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<style>
-:root{
-  color-scheme:light;
-  --navy:#0b2a4a; --navy-2:#163d66; --accent:#f28c00; --accent-2:#d97a00;
-  --bg:#f4f6f9; --card:#fff; --text:#1b2530; --muted:#5b6b7c; --line:#dde3ea;
-  --field:#fff; --focus:#2f7bd6; --ok:#1f8a4c; --warn:#b45309; --err:#c0392b;
-  --radius:12px; --brand:#1f6aad;
-  --slab:Rockwell,"Roboto Slab","Zilla Slab","Rockwell Nova",Georgia,"Times New Roman",serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:inherit}
-.wrap{max-width:980px;margin:0 auto;padding:0 16px}
-
-/* Header */
-header.site{background:var(--navy);color:#fff}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;text-decoration:none;color:#fff}
-.logo svg{flex:none}
-.logo span b{color:var(--accent)}
-nav.top{display:flex;gap:18px;font-size:.95rem}
-nav.top a{color:#cfe0f2;text-decoration:none}
-nav.top a:hover{color:#fff}
-@media (max-width:640px){nav.top{display:none}}
-
-/* Hero */
-.hero{background:linear-gradient(180deg,var(--navy) 0,var(--navy) 220px,var(--bg) 220px);padding:28px 0 8px}
-.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:0 10px 30px rgba(11,42,74,.15);padding:28px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
-.hero h1{font-family:var(--slab);margin:0 0 8px;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.2;color:var(--navy-2)}
-.hero p{margin:0 0 16px;color:var(--muted)}
-.usp{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:6px}
-.usp li{display:flex;gap:8px;align-items:flex-start}
-.usp li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.3l2.6 2.6L13 6.5' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/18px no-repeat}
-.dl-box{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:var(--bg)}
-.dl-box h2{margin:0 0 4px;font-size:1.05rem}
-.dl-box p{font-size:.9rem;margin:0 0 12px}
-@media (max-width:760px){.hero-card{grid-template-columns:1fr;padding:20px}}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:12px 18px;font:600 1rem/1.2 inherit;cursor:pointer;text-decoration:none;transition:background .15s,transform .05s}
-.btn:active{transform:translateY(1px)}
-.btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:var(--accent-2)}
-.btn-secondary{background:var(--navy);color:#fff}
-.btn-secondary:hover{background:#12385f}
-.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
-.btn-ghost:hover{border-color:var(--muted)}
-.btn[disabled]{opacity:.6;cursor:progress}
-.btn-row{display:flex;flex-wrap:wrap;gap:10px}
-
-/* Steps */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 8px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-.step b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;margin-bottom:6px;font-size:.9rem}
-.step p{margin:0;color:var(--muted);font-size:.93rem}
-@media (max-width:700px){.steps{grid-template-columns:1fr}}
-
-/* Form */
-h2.sec-title{font-family:var(--slab);font-size:1.5rem;margin:34px 0 4px;color:var(--navy-2)}
-.lead{color:var(--muted);margin:0 0 16px}
-form{display:grid;gap:16px}
-fieldset{margin:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:20px 20px 22px;min-width:0}
-legend{padding:0;float:left;width:100%;font-weight:700;font-size:1.1rem;color:var(--navy-2);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-legend .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:7px;background:var(--accent);color:#fff;font-size:.85rem;flex:none}
-legend small{font-weight:400;color:var(--muted);font-size:.85rem}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;clear:both}
-.grid .full{grid-column:1/-1}
-@media (max-width:640px){.grid{grid-template-columns:1fr}}
-label.f{display:grid;gap:5px;font-size:.92rem;font-weight:600}
-label.f .hint{font-weight:400;color:var(--muted);font-size:.82rem}
-input[type=text],input[type=date],input[type=tel],input[type=number],textarea{width:100%;font:inherit;color:var(--text);background:var(--field);border:1px solid var(--line);border-radius:9px;padding:10px 12px;min-height:44px}
-textarea{resize:vertical;min-height:70px}
-input:focus,textarea:focus{outline:2px solid var(--focus);outline-offset:1px;border-color:transparent}
-.req::after{content:" *";color:var(--err)}
-.money{position:relative}
-.money::before{content:"€";position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
-.money input{padding-left:28px;text-align:right;font-variant-numeric:tabular-nums}
-.suffix{position:relative}
-.suffix input{padding-right:70px}
-.suffix span{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem;pointer-events:none}
-
-.q{clear:both;border-top:1px dashed var(--line);padding-top:14px;margin-top:14px}
-.q:first-of-type{border-top:0;padding-top:0;margin-top:0}
-.q > p{margin:0 0 8px;font-weight:600;font-size:.95rem}
-.choices{display:flex;flex-wrap:wrap;gap:8px}
-.choices.col{flex-direction:column}
-.choice{position:relative}
-.choice input{position:absolute;opacity:0;pointer-events:none}
-.choice span{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--field);border-radius:9px;padding:10px 14px;cursor:pointer;min-height:44px;font-size:.95rem}
-.choice span::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--muted);transition:all .12s}
-.choice input:checked + span{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--field))}
-.choice input:checked + span::before{border-color:var(--accent);background:radial-gradient(circle,var(--accent) 0 45%,transparent 50%)}
-.choice input:focus-visible + span{outline:2px solid var(--focus);outline-offset:1px}
-.sub{margin-top:10px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--bg);border-radius:0 9px 9px 0}
-.sub[hidden]{display:none}
-
-.inc{display:grid;grid-template-columns:28px minmax(0,1fr) 190px;gap:8px 12px;align-items:center;clear:both}
-.inc .nr{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
-.inc label{font-size:.93rem}
-.inc sup{color:var(--muted)}
-.inc .total{font-weight:700;border-top:2px solid var(--line);padding-top:10px}
-.inc .total-val{font-weight:700;text-align:right;border-top:2px solid var(--line);padding-top:10px;font-variant-numeric:tabular-nums;padding-right:12px}
-@media (max-width:560px){.inc{grid-template-columns:22px minmax(0,1fr)} .inc .money,.inc .total-val{grid-column:2}}
-.foot{clear:both;margin:14px 0 0;padding:0;list-style:none;font-size:.82rem;color:var(--muted);display:grid;gap:3px}
-
-.notice{border-radius:10px;padding:12px 14px;font-size:.92rem;border:1px solid var(--line);background:var(--bg)}
-.notice.warn{border-color:color-mix(in srgb,var(--warn) 45%,transparent);background:color-mix(in srgb,var(--warn) 8%,var(--card))}
-.notice.ok{border-color:color-mix(in srgb,var(--ok) 45%,transparent);background:color-mix(in srgb,var(--ok) 8%,var(--card))}
-.notice ul{margin:6px 0 0;padding-left:20px}
-
-.actions{position:sticky;bottom:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:12px 0;margin-top:6px}
-.actions .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.actions .status{font-size:.9rem;color:var(--muted)}
-
-/* FAQ */
-details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 16px;margin-bottom:8px}
-summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin:0 0 14px;color:var(--muted)}
-
-/* Doelgroepen */
-.aud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 0}
-.aud article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;scroll-margin-top:16px}
-.aud .ico{width:96px;height:96px;margin:0 auto 6px;color:var(--brand)}
-.aud h3{font-family:var(--slab);text-align:center;margin:0 0 12px;font-size:1.35rem}
-.aud ol{margin:0;padding-left:20px;color:var(--muted);font-size:.92rem;display:grid;gap:6px}
-.aud ol strong{color:var(--text)}
-@media (max-width:820px){.aud{grid-template-columns:1fr}}
-.tips{columns:2;column-gap:14px}
-.tips details{break-inside:avoid}
-@media (max-width:760px){.tips{columns:1}}
-.tips ul{margin:0 0 14px;padding-left:20px;color:var(--muted)}
-.tips li{margin-bottom:4px}
-.partners{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 14px}
-.partners a{color:#fff}
-.mini-btn{border:1px solid var(--line);background:var(--field);color:var(--navy-2);border-radius:7px;padding:3px 8px;font:600 .78rem/1.3 inherit;cursor:pointer;margin-left:6px}
-@media (max-width:640px){
-  .actions .status{display:none}
-  .actions .btn-row{width:100%;flex-wrap:nowrap}
-  .actions .btn{flex:1;padding:11px 10px;font-size:.92rem}
-  .actions #reset{flex:0 0 auto}
-  .actions .lg{display:none}
-}
-footer.site{margin-top:40px;background:var(--navy);color:#cfe0f2;font-size:.88rem;padding:22px 0 90px}
-footer.site p{margin:0 0 6px}
-.err-msg{color:var(--err);font-size:.82rem;font-weight:400}
-.invalid{border-color:var(--err)!important}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='8,1.5 24,1.5 32,16 24,30.5 8,30.5 0,16' fill='%23FFCD00'/%3E%3Cpath d='M9.5 16.5l4.5 4.5 8.5-9' stroke='%231D2632' stroke-width='3.2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/wgv.css">
 </head>
 <body>
 <header class="site">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="werkgeversverklaring.nl">
-      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#fff" fill-opacity=".1"/><path d="M9 16.5l4.5 4.5L23 11.5" stroke="#f28c00" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="hexlogo"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M71.7367 22.7983L29.5849 63.505L11.3477 45.2678L14.8832 41.7322L29.646 56.495L68.2634 19.2017L71.7367 22.7983Z" fill="currentColor"/></svg></span>
       <span>werkgevers<b>verklaring</b>.nl</span>
     </a>
-    <nav class="top">
-      <a href="#voor-wie">Voor wie</a>
-      <a href="#invullen">Online invullen</a>
-      <a href="#downloaden">Blanco downloaden</a>
-      <a href="#aandachtspunten">Aandachtspunten</a>
-    </nav>
+    <div class="nav-wrap">
+      <nav class="top">
+        <a href="./" aria-current="page">Home</a>
+        <a href="#invullen">Online invullen</a>
+        <a href="#downloaden">Blanco downloaden</a>
+        <a href="#aandachtspunten">Aandachtspunten</a>
+      </nav>
+      <a class="btn-adv" href="adviseurs.html"><svg aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M57 15.5L40.0002 6L23 15.5V34.5L40.0002 44L57 34.5V15.5ZM40.0002 11.7277L28 18.4336V31.5664L40.0002 38.2723L52 31.5664V18.4336L40.0002 11.7277Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M23.3333 47L10 70H70L56.6667 47H23.3333ZM26.2142 52L18.678 65H28.7663L33.3587 52H26.2142ZM41.3385 52H38.6615L34.0691 65H45.9309L41.3385 52ZM51.2337 65H61.322L53.7858 52H46.6413L51.2337 65Z" fill="currentColor"/></svg><span>Voor adviseurs</span></a>
+    </div>
   </div>
 </header>
 
@@ -176,20 +31,21 @@ footer.site p{margin:0 0 6px}
   <div class="wrap">
     <div class="hero-card">
       <div>
-        <h1>Werkgeversverklaring online invullen en downloaden als pdf</h1>
+        <h1>Werkgeversverklaring <mark>online invullen</mark> en downloaden als pdf</h1>
         <p>Vul het officiële NHG-model werkgeversverklaring in via dit formulier. Je krijgt direct een ingevulde pdf om te laten ondertekenen en bij je hypotheekaanvraag aan te leveren.</p>
         <ul class="usp">
-          <li>Gratis, zonder account</li>
-          <li>Je gegevens blijven in je browser en worden niet verstuurd of opgeslagen</li>
-          <li>Het originele NHG-model, netjes ingevuld</li>
+          <li><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M71.7367 22.7983L29.5849 63.505L11.3477 45.2678L14.8832 41.7322L29.646 56.495L68.2634 19.2017L71.7367 22.7983Z" fill="currentColor"/></svg>Gratis, zonder account</li>
+          <li><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M71.7367 22.7983L29.5849 63.505L11.3477 45.2678L14.8832 41.7322L29.646 56.495L68.2634 19.2017L71.7367 22.7983Z" fill="currentColor"/></svg>Je gegevens blijven in je browser en worden niet verstuurd of opgeslagen</li>
+          <li><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M71.7367 22.7983L29.5849 63.505L11.3477 45.2678L14.8832 41.7322L29.646 56.495L68.2634 19.2017L71.7367 22.7983Z" fill="currentColor"/></svg>Het originele NHG-model, netjes ingevuld</li>
         </ul>
         <a class="btn btn-primary" href="#invullen">Start met invullen</a>
       </div>
       <div class="dl-box" id="downloaden">
+        <svg class="pdf-ico" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M48.0859 56.2266H52.9297V54.5625H48.0859V51.2969H53.5781V49.625H46.0391V61H48.0859V56.2266Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M36.2188 61V49.625H39.1016C39.612 49.625 40.0885 49.6849 40.5312 49.8047C40.974 49.9245 41.3802 50.0938 41.75 50.3125C42.1042 50.5104 42.4193 50.7552 42.6953 51.0469C42.9766 51.3385 43.2161 51.6615 43.4141 52.0156C43.6328 52.4115 43.7995 52.849 43.9141 53.3281C44.0339 53.8073 44.0938 54.3177 44.0938 54.8594V55.7812C44.0938 56.2969 44.0391 56.7891 43.9297 57.2578C43.8203 57.7214 43.6641 58.1458 43.4609 58.5312C43.263 58.8906 43.0286 59.2214 42.7578 59.5234C42.487 59.8203 42.1901 60.0703 41.8672 60.2734C41.4974 60.5078 41.0859 60.6875 40.6328 60.8125C40.1849 60.9375 39.7031 61 39.1875 61H36.2188ZM38.2734 51.2812V59.3594H39.1875C39.4896 59.3594 39.7682 59.3229 40.0234 59.25C40.2786 59.1719 40.5104 59.0625 40.7188 58.9219C40.9375 58.776 41.1302 58.5911 41.2969 58.3672C41.4688 58.1432 41.612 57.8828 41.7266 57.5859C41.8203 57.3359 41.8906 57.0599 41.9375 56.7578C41.9896 56.4557 42.0182 56.1302 42.0234 55.7812V54.8438C42.0182 54.5104 41.9896 54.1953 41.9375 53.8984C41.8906 53.5964 41.8177 53.3177 41.7188 53.0625C41.599 52.7552 41.4401 52.4818 41.2422 52.2422C41.0495 51.9974 40.8203 51.7995 40.5547 51.6484C40.3568 51.5339 40.1354 51.4453 39.8906 51.3828C39.651 51.3151 39.388 51.2812 39.1016 51.2812H38.2734Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M28.8594 61V56.75H30.6641C31.263 56.7448 31.8073 56.6562 32.2969 56.4844C32.7865 56.3125 33.2083 56.0729 33.5625 55.7656C33.9115 55.4583 34.1823 55.0911 34.375 54.6641C34.5677 54.2318 34.6641 53.7552 34.6641 53.2344C34.6641 52.6875 34.5677 52.1927 34.375 51.75C34.1823 51.3073 33.9115 50.9297 33.5625 50.6172C33.2083 50.3047 32.7865 50.0625 32.2969 49.8906C31.8073 49.7135 31.263 49.625 30.6641 49.625H26.8203V61H28.8594ZM30.6641 55.0859H28.8594V51.2812H30.6641C30.9818 51.2812 31.2604 51.3333 31.5 51.4375C31.7448 51.5365 31.9505 51.6745 32.1172 51.8516C32.2786 52.0234 32.401 52.2292 32.4844 52.4688C32.5677 52.7083 32.6094 52.9688 32.6094 53.25C32.6094 53.5052 32.5677 53.7448 32.4844 53.9688C32.401 54.1927 32.276 54.388 32.1094 54.5547C31.9427 54.7214 31.7396 54.8516 31.5 54.9453C31.2604 55.0391 30.9818 55.0859 30.6641 55.0859Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M13 19.9497V73H67V7H26.125L13 19.9497ZM62 68V12H32.5V26.5H18V68H62ZM18.5478 21.5L27.5 12.6674V21.5H18.5478Z" fill="currentColor"/></svg>
         <h2>Werkgeversverklaring NHG 2027</h2>
-        <p class="muted" style="color:var(--muted)">Liever op papier of zelf in een pdf-lezer invullen? Download het lege, invulbare model.</p>
-        <a class="btn btn-secondary" href="assets/werkgeversverklaring-nhg-2027.pdf" download="Werkgeversverklaring-NHG-2027-blanco.pdf">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        <p>Liever op papier of zelf in een pdf-lezer invullen? Download het lege, invulbare model.</p>
+        <a class="btn btn-secondary" href="assets/werkgeversverklaring-nhg-2027.pdf" download="Werkgeversverklaring model NHG 2027.pdf">
+          <svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M21.2323 33.7673L40.0001 52.535L58.7678 33.7673L55.2323 30.2317L42.5001 42.964V9.99951L37.5001 9.99951L37.5001 42.964L24.7678 30.2317L21.2323 33.7673Z" fill="currentColor"/><path d="M15.5 39.9999V55.8394L24.1605 64.4999H55.8395L64.5 55.8394V39.9999H69.5V57.9104L57.9105 69.4999H22.0895L10.5 57.9104V39.9999H15.5Z" fill="currentColor"/></svg>
           Download blanco pdf
         </a>
         <p style="margin:10px 0 0;font-size:.8rem;color:var(--muted)">PDF · 1 pagina · invulbaar</p>
@@ -197,15 +53,15 @@ footer.site p{margin:0 0 6px}
     </div>
 
     <div class="steps">
-      <div class="step"><b>1</b><div><strong>Invullen</strong><p>De werkgever (of werknemer) vult de gegevens hieronder in.</p></div></div>
-      <div class="step"><b>2</b><div><strong>Pdf downloaden</strong><p>Je krijgt het NHG-model met al je gegevens erin.</p></div></div>
-      <div class="step"><b>3</b><div><strong>Laten ondertekenen</strong><p>De werkgever controleert en ondertekent de verklaring.</p></div></div>
+      <div class="step"><span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M53 57L27 57V52L53 52V57Z" fill="currentColor"/><path d="M27 44L53 44V39L27 39V44Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M13 73V19.9497L26.125 7H67V73H13ZM62 12V68H18V26.5H32.5V12H62ZM27.5 12.6674L18.5478 21.5H27.5V12.6674Z" fill="currentColor"/></svg></span><div><strong>Invullen</strong><p>De werkgever (of werknemer) vult de gegevens hieronder in.</p></div></div>
+      <div class="step"><span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M21.2323 33.7673L40.0001 52.535L58.7678 33.7673L55.2323 30.2317L42.5001 42.964V9.99951L37.5001 9.99951L37.5001 42.964L24.7678 30.2317L21.2323 33.7673Z" fill="currentColor"/><path d="M15.5 39.9999V55.8394L24.1605 64.4999H55.8395L64.5 55.8394V39.9999H69.5V57.9104L57.9105 69.4999H22.0895L10.5 57.9104V39.9999H15.5Z" fill="currentColor"/></svg></span><div><strong>Pdf downloaden</strong><p>Je krijgt het NHG-model met al je gegevens erin.</p></div></div>
+      <div class="step"><span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M27.8577 9.32715L24.1412 12.672L35.595 25.3985L40.5445 15.4996H46.0824L28.9036 52.5H6.99939V57.5H26.5822L20.0824 71.4996H38.6092L44.9726 57.5H50.9579L46.1915 68.4996H65.9994V63.4996H53.8074L56.4072 57.5H72.9994V52.5H58.5739L66.8074 33.4996H50.3896L41.7531 52.5H34.4162L53.9165 10.4996H37.4543L34.4038 16.6006L27.8577 9.32715ZM32.0948 57.5L27.9165 66.4996H35.3896L39.4804 57.5H32.0948ZM47.2454 52.5H53.1246L59.1915 38.4996H53.6092L47.2454 52.5Z" fill="currentColor"/><path d="M5.22266 30.7588L11.5273 37.0001L5.22278 43.2412L8.77612 46.7588L15.0806 40.5177L21.2227 46.598L24.776 43.0804L18.634 37.0001L24.7761 30.9197L21.2228 27.402L15.0806 33.4825L8.776 27.2412L5.22266 30.7588Z" fill="currentColor"/></svg></span><div><strong>Laten ondertekenen</strong><p>De werkgever controleert en ondertekent de verklaring.</p></div></div>
     </div>
 
     <h2 class="sec-title" id="voor-wie">Hoe werkt het voor jou?</h2>
     <div class="aud">
       <article id="werkgever">
-        <svg class="ico" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true"><path d="M40 20a10 10 0 0 1 20 0v6a10 10 0 0 1-20 0z" transform="translate(0 2) scale(1) "/><path d="M22 78c0-17 9-27 21-27h14c12 0 21 10 21 27z"/><path d="M43 51l-6 6 5 5-5 5 13 11M57 51l6 6-5 5 5 5-13 11M45 51l3 27M55 51l-3 27M47 51l3 4 3-4M50 55l-3 23M50 55l3 23"/></svg>
+        <span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M32 56V51H37V56H32Z" fill="currentColor"/><path d="M44 51V56H49V51H44Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M56 13H53V15H67L70 36H67V70H13V36H10L13 15H27V13H24V8H56V13ZM32 13H48V15H32V13ZM15.765 31L17.3365 20H24.7112L23.2445 31H15.765ZM28.2888 31L29.7555 20H38V31H28.2888ZM56.8721 31H64.235L62.6635 20H56.1388L56.8721 31ZM51.861 31L51.1277 20H43V31H51.861ZM62 65H56V39H24V65H18V36H62V65ZM29 44H38L38 65H29V44ZM51 65H43V44H51V65Z" fill="currentColor"/></svg></span>
         <h3>Werkgever</h3>
         <ol>
           <li>Vul <a href="#invullen"><strong>het formulier hieronder</strong></a> volledig in en download de pdf.</li>
@@ -215,7 +71,7 @@ footer.site p{margin:0 0 6px}
         </ol>
       </article>
       <article id="werknemer">
-        <svg class="ico" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true"><path d="M38 27v4a12 12 0 0 0 24 0v-4"/><path d="M32 23h36v4H32zM36 23a14 14 0 0 1 28 0M47 9h6v9M41 13v5M59 13v5"/><path d="M22 78c0-17 9-27 21-27h14c12 0 21 10 21 27z"/><path d="M41 51v27M59 51v27M45 51l5 6 5-6M50 57v21M41 62h4M41 67h4M55 62h4M55 67h4"/></svg>
+        <span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M40.0002 6L57 15.5V34.5L40.0002 44L23 34.5V15.5L40.0002 6ZM28 18.4336L40.0002 11.7277L52 18.4336V31.5664L40.0002 38.2723L28 31.5664V18.4336Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M23.3333 47H56.6667L70 70H10L23.3333 47ZM18.678 65L26.2142 52H53.7858L61.322 65H18.678Z" fill="currentColor"/></svg></span>
         <h3>Werknemer</h3>
         <ol>
           <li>Je hypotheekadviseur vraagt om een werkgeversverklaring. Stuur de link naar deze site door naar je werkgever.</li>
@@ -224,7 +80,7 @@ footer.site p{margin:0 0 6px}
         </ol>
       </article>
       <article id="intermediair">
-        <svg class="ico" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M30 8h40v24H55l-5 6-5-6H30z"/><path d="M38 16h24M38 21h24M42 26h16"/><circle cx="31" cy="52" r="7"/><circle cx="69" cy="52" r="7"/><circle cx="50" cy="51" r="8.5"/><path d="M14 74c0-8 4-13 11-13h11M86 74c0-8-4-13-11-13H64M30 80c0-10 5-16 13-16h14c8 0 13 6 13 16z"/></svg>
+        <span class="hx"><svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M57 15.5L40.0002 6L23 15.5V34.5L40.0002 44L57 34.5V15.5ZM40.0002 11.7277L28 18.4336V31.5664L40.0002 38.2723L52 31.5664V18.4336L40.0002 11.7277Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M23.3333 47L10 70H70L56.6667 47H23.3333ZM26.2142 52L18.678 65H28.7663L33.3587 52H26.2142ZM41.3385 52H38.6615L34.0691 65H45.9309L41.3385 52ZM51.2337 65H61.322L53.7858 52H46.6413L51.2337 65Z" fill="currentColor"/></svg></span>
         <h3>Intermediair</h3>
         <ol>
           <li>Stuur je klant de link naar deze site. De klant geeft hem door aan de werkgever.</li>
@@ -242,6 +98,7 @@ footer.site p{margin:0 0 6px}
   <h2 class="sec-title">Werkgeversverklaring invullen</h2>
   <p class="lead">Velden met <span style="color:var(--err)">*</span> zijn nodig voor een volledige verklaring. Je kunt ook een gedeeltelijk ingevulde pdf downloaden.</p>
 
+  <!--WGV-FORM-START-->
   <form id="wgv" novalidate autocomplete="off">
 
     <!-- 1 Werkgever -->
@@ -427,20 +284,23 @@ footer.site p{margin:0 0 6px}
 
     <div id="check" class="notice" hidden></div>
   </form>
+  <!--WGV-FORM-END-->
 </main>
 
+<!--WGV-ACTIONS-START-->
 <div class="actions">
   <div class="wrap">
     <span class="status" id="status">Je gegevens worden niet opgeslagen. Sluit je de pagina, dan ben je ze kwijt.</span>
     <div class="btn-row">
       <button type="button" class="btn btn-ghost" id="reset"><span><span class="lg">Formulier </span>leegmaken</span></button>
       <button type="button" class="btn btn-primary" id="download">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+        <svg class="" aria-hidden="true" viewBox="0 0 80 80" fill="none"><path d="M21.2323 33.7673L40.0001 52.535L58.7678 33.7673L55.2323 30.2317L42.5001 42.964V9.99951L37.5001 9.99951L37.5001 42.964L24.7678 30.2317L21.2323 33.7673Z" fill="currentColor"/><path d="M15.5 39.9999V55.8394L24.1605 64.4999H55.8395L64.5 55.8394V39.9999H69.5V57.9104L57.9105 69.4999H22.0895L10.5 57.9104V39.9999H15.5Z" fill="currentColor"/></svg>
         <span>Download <span class="lg">ingevulde </span>pdf</span>
       </button>
     </div>
   </div>
 </div>
+<!--WGV-ACTIONS-END-->
 
 <section class="wrap" id="aandachtspunten">
   <h2 class="sec-title">Aandachtspunten bij het invullen</h2>
@@ -469,42 +329,59 @@ footer.site p{margin:0 0 6px}
   <details><summary>Kan ik de pdf na het downloaden nog aanpassen?</summary><p>Ja. De gedownloade pdf blijft invulbaar, zodat de werkgever nog iets kan corrigeren en digitaal kan ondertekenen.</p></details>
 </section>
 
+<section class="wrap" id="disclaimer">
+  <h2 class="sec-title">Disclaimer</h2>
+  <div class="disc">
+    <p>werkgeversverklaring.nl biedt het model werkgeversverklaring van Nationale Hypotheek Garantie (NHG) gratis aan als hulpmiddel bij het invullen. Deze site is geen onderdeel van en niet verbonden aan Stichting Waarborgfonds Eigen Woningen (NHG).</p>
+    <ul>
+      <li><strong>Verantwoordelijkheid voor de inhoud.</strong> De werkgever is verantwoordelijk voor de juistheid en volledigheid van de gegevens in de werkgeversverklaring en ondertekent die. werkgeversverklaring.nl controleert de ingevulde gegevens niet.</li>
+      <li><strong>Geen advies.</strong> De informatie en aandachtspunten op deze site zijn algemeen van aard en geen hypotheek-, juridisch of fiscaal advies. Neem voor je persoonlijke situatie contact op met je hypotheekadviseur.</li>
+      <li><strong>Versie en acceptatie.</strong> Geldverstrekkers en NHG kunnen eisen stellen aan de versie en vorm van de werkgeversverklaring. Er is geen garantie dat een op deze site ingevulde verklaring door een geldverstrekker wordt geaccepteerd. Controleer bij je adviseur of geldverstrekker welke versie vereist is.</li>
+      <li><strong>Aansprakelijkheid.</strong> Hoewel deze site met zorg is samengesteld, aanvaardt Blinqx Verzekering &amp; Hypotheek geen aansprakelijkheid voor schade die voortvloeit uit het gebruik van deze site, het model of de gemaakte pdf, of uit het tijdelijk niet beschikbaar zijn van de site. Aan de inhoud kunnen geen rechten worden ontleend.</li>
+      <li><strong>Privacy.</strong> De pdf wordt in je eigen browser gemaakt. Ingevulde gegevens worden niet naar een server verstuurd en niet opgeslagen.</li>
+      <li><strong>Externe links.</strong> Voor de inhoud van websites waarnaar wordt verwezen, is Blinqx Verzekering &amp; Hypotheek niet verantwoordelijk.</li>
+    </ul>
+  </div>
+</section>
+
 <footer class="site">
   <div class="wrap">
-    <p><strong style="color:#fff">werkgeversverklaring.nl</strong> · Online het model werkgeversverklaring invullen.</p>
-    <p style="margin-top:14px">Deze site wordt u aangeboden door:</p>
-    <div class="partners">
-      <a href="https://www.hypotheekbond.nl" rel="noopener">Nationale Hypotheekbond</a>
-      <a href="https://www.dutchmedialab.nl" rel="noopener">Dutch Media Lab</a>
-      <a href="https://www.mijnhuiszaken.nl" rel="noopener">MijnHuiszaken.nl</a>
+    <div class="cols">
+      <div>
+        <h4>werkgeversverklaring.nl</h4>
+        <p>Vul het model werkgeversverklaring online in en download hem direct als pdf. Gratis, en je gegevens blijven in je eigen browser.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Blinqx Verzekering &amp; Hypotheek<br>Hullenbergweg 109<br>1101 CL Amsterdam</p>
+        <p>T: <a href="tel:+31207582111">020 - 758 21 11</a><br><a href="https://verzekeringhypotheek.blinqx.tech" rel="noopener">verzekeringhypotheek.blinqx.tech</a></p>
+      </div>
+      <div>
+        <h4>Meer tools</h4>
+        <ul>
+          <li><a href="https://woningcijfer.nl" rel="noopener">Woningcijfer.nl</a></li>
+          <li><a href="https://klimaatcijfer.nl" rel="noopener">Klimaatcijfer.nl</a></li>
+          <li><a href="https://funderingscijfer.nl" rel="noopener">Funderingscijfer.nl</a></li>
+          <li><a href="https://support-eblinqx-connect.nl/sites/pandwise-nl/index.html" rel="noopener">PandWise</a></li>
+          <li><a href="https://pensioencijfer.nl" rel="noopener">Pensioencijfer.nl</a></li>
+        </ul>
+      </div>
     </div>
-    <p>Dutch Media Lab · Diemeremere 7, 1112 TA Diemen · <a href="tel:+31854011671" style="color:#fff">085-401 16 71</a> · <a href="mailto:info@dutchmedialab.nl" style="color:#fff">info@dutchmedialab.nl</a></p>
-    <p>Deze site is geen onderdeel van en niet verbonden aan Stichting Waarborgfonds Eigen Woningen (NHG). Het model werkgeversverklaring is van NHG. Controleer altijd bij je adviseur of geldverstrekker welke versie vereist is. Aan het gebruik van deze site en het model kunnen geen rechten worden ontleend.</p>
-    <p>Pdf gemaakt met <a href="https://pdf-lib.js.org/" rel="noopener">pdf-lib</a> (MIT-licentie), lokaal in je browser.</p>
+    <div class="legal">
+      <p>Niet verbonden aan NHG. Aan de inhoud van deze site kunnen geen rechten worden ontleend. Lees de <a href="./#disclaimer">disclaimer</a>.</p>
+      <p>Pdf gemaakt met <a href="https://pdf-lib.js.org/" rel="noopener">pdf-lib</a> (MIT-licentie), lokaal in je browser.</p>
+    </div>
   </div>
 </footer>
 
 <script src="vendor/pdf-lib.min.js"></script>
+<script src="assets/wgv-lib.js"></script>
+<!--WGV-UI-START-->
 <script>
 (function(){
   'use strict';
-  var PDF_URL = 'assets/werkgeversverklaring-nhg-2027.pdf';
-  var form = document.getElementById('wgv');
-  var nf = new Intl.NumberFormat('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
-
-  // ---------- Getalnotatie ----------
-  function parseEur(s){
-    if(s==null) return null;
-    s = String(s).replace(/[€\s]/g,'');
-    if(!s) return null;
-    // NL: punt = duizendtal, komma = decimaal. Alleen punt met 1-2 decimalen aan het eind => decimaal.
-    if(s.indexOf(',')>-1){ s = s.replace(/\./g,'').replace(',','.'); }
-    else if(/^\d{1,3}(\.\d{3})+$/.test(s)){ s = s.replace(/\./g,''); }
-    var n = parseFloat(s);
-    return isFinite(n) ? n : null;
-  }
-  function fmtEur(n){ return n==null ? '' : nf.format(n); }
-  function fmtDate(iso){ if(!iso) return ''; var p = iso.split('-'); return p.length===3 ? p[2]+'-'+p[1]+'-'+p[0] : iso; }
+  var W = window.WGV, form = document.getElementById('wgv');
+  var parseEur = W.parseEur, fmtEur = W.fmtEur;
 
   form.querySelectorAll('[data-eur]').forEach(function(el){
     el.addEventListener('blur', function(){ var n = parseEur(el.value); el.value = n==null ? (el.value.trim()? el.value : '') : fmtEur(n); calcTotal(); });
@@ -524,14 +401,13 @@ footer.site p{margin:0 0 6px}
     if(s==null){ document.getElementById('i1').focus(); return; }
     document.getElementById('i2').value = fmtEur(Math.round(s*8)/100); calcTotal();
   });
-
   function calcTotal(){
     var t = 0;
-    document.querySelectorAll('#inc [data-eur]').forEach(function(el){ var n = parseEur(el.value); if(n) t += n; });
-    document.getElementById('total').textContent = '€ ' + nf.format(t);
+    form.querySelectorAll('#inc [data-eur]').forEach(function(el){ var n = parseEur(el.value); if(n) t += n; });
+    document.getElementById('total').textContent = '€ ' + W.nf.format(t);
   }
 
-  // ---------- Conditionele velden ----------
+  // Conditionele velden
   function radio(name){ var el = form.querySelector('input[name="'+name+'"]:checked'); return el ? el.value : ''; }
   function applyConditions(){
     document.querySelectorAll('[data-show]').forEach(function(el){
@@ -544,12 +420,15 @@ footer.site p{margin:0 0 6px}
   form.addEventListener('change', function(e){ if(e.target.type==='radio') applyConditions(); });
   applyConditions();
 
-  // Datum ondertekening standaard vandaag
-  (function(){ var d = new Date(), el = document.getElementById('datum-ond');
-    el.value = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); })();
+  function today(){ var d = new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+  document.getElementById('datum-ond').value = today();
 
-  // ---------- Controle ----------
+  // Controle
   function isVisible(el){ return !el.closest('[hidden]'); }
+  function labelOf(el){
+    var l = el.closest('label'); if(!l) return el.getAttribute('aria-label') || el.dataset.pdf;
+    var s = l.querySelector('span'); return (s ? s.textContent : l.childNodes[0].textContent).trim();
+  }
   function check(){
     var missing = [];
     form.querySelectorAll('.invalid').forEach(function(el){ el.classList.remove('invalid'); });
@@ -564,19 +443,17 @@ footer.site p{margin:0 0 6px}
     if(kvk.value && !/^\d{8}$/.test(kvk.value)){ kvk.classList.add('invalid'); missing.push('KvK-nummer (8 cijfers)'); }
     return missing;
   }
-  function labelOf(el){
-    var l = el.closest('label'); if(!l) return el.getAttribute('aria-label') || el.dataset.pdf;
-    var s = l.querySelector('span'); return (s ? s.textContent : l.childNodes[0].textContent).trim();
-  }
 
-  // ---------- PDF vullen ----------
+  // Formulier -> pdf-velden
+  function yesNo(b, base, v){ b[base+' nee'] = v==='nee' ? 'Nee' : 'Off'; b[base+' ja'] = v==='ja' ? 'Ja' : 'Off'; }
+  function cap(v){ return v==='ja' ? 'Ja' : v==='nee' ? 'Nee' : 'Off'; }
   function collect(){
     var data = { text:{}, btn:{} };
     form.querySelectorAll('[data-pdf]').forEach(function(el){
       var v = '';
       if(isVisible(el)){
         v = el.value.trim();
-        if(el.hasAttribute('data-date')) v = fmtDate(v);
+        if(el.hasAttribute('data-date')) v = W.fmtDate(v);
         else if(el.hasAttribute('data-eur')){ var n = parseEur(v); v = n==null ? v : fmtEur(n); }
       }
       data.text[el.dataset.pdf] = v;
@@ -600,83 +477,8 @@ footer.site p{margin:0 0 6px}
     b['Loonbeslag of looncessie'] = cap(radio('beslag'));
     return data;
   }
-  function yesNo(b, base, v){ b[base+' nee'] = v==='nee' ? 'Nee' : 'Off'; b[base+' ja'] = v==='ja' ? 'Ja' : 'Off'; }
-  function cap(v){ return v==='ja' ? 'Ja' : v==='nee' ? 'Nee' : 'Off'; }
-
-  // Vinkje als vectorpad: het model gebruikt ZapfDingbats, dat niet elke pdf-viewer goed toont.
-  function checkAppearance(doc, w, h){
-    var r = function(n){ return (Math.round(n*1000)/1000).toString(); };
-    var ops = 'q 0.8615 0.9088 0.9155 rg 0 0 '+r(w)+' '+r(h)+' re f Q ' +
-      'q 0.043 0.165 0.29 RG '+r(Math.max(w,h)*0.14)+' w 1 J 1 j ' +
-      r(w*0.18)+' '+r(h*0.52)+' m '+r(w*0.42)+' '+r(h*0.24)+' l '+r(w*0.84)+' '+r(h*0.8)+' l S Q';
-    return doc.context.register(doc.context.stream(ops, {Type:'XObject', Subtype:'Form', BBox:[0,0,w,h]}));
-  }
-  function setButton(doc, field, state){
-    var L = PDFLib, af = field.acroField, Off = L.PDFName.of('Off');
-    var stName = L.PDFName.of(state);
-    var any = false;
-    af.getWidgets().forEach(function(w){
-      var ap = w.dict.lookup(L.PDFName.of('AP')), n = ap && ap.lookup(L.PDFName.of('N'));
-      var has = state!=='Off' && n && typeof n.has==='function' && n.has(stName);
-      if(has){
-        var rect = w.getRectangle();
-        n.set(stName, checkAppearance(doc, rect.width, rect.height));
-        var mk = w.dict.lookup(L.PDFName.of('MK')); // pdf-viewers die zelf tekenen: vinkje i.p.v. blokje
-        if(mk) mk.set(L.PDFName.of('CA'), L.PDFString.of('4'));
-      }
-      w.dict.set(L.PDFName.of('AS'), has ? stName : Off);
-      if(has) any = true;
-    });
-    af.dict.set(L.PDFName.of('V'), any ? stName : Off);
-  }
-
-  var templateBytes = null;
-  async function getTemplate(){
-    if(templateBytes) return templateBytes;
-    var res = await fetch(PDF_URL);
-    if(!res.ok) throw new Error('Kon het pdf-model niet laden ('+res.status+').');
-    templateBytes = await res.arrayBuffer();
-    return templateBytes;
-  }
-
-  async function buildPdf(data){
-    var L = PDFLib;
-    var doc = await L.PDFDocument.load(await getTemplate());
-    var f = doc.getForm();
-    var font = await doc.embedFont(L.StandardFonts.Helvetica);
-    Object.keys(data.text).forEach(function(name){
-      var fld; try{ fld = f.getTextField(name); }catch(e){ console.warn('Veld ontbreekt', name); return; }
-      var v = data.text[name];
-      var max = fld.getMaxLength(); if(max && v.length>max) v = v.slice(0,max);
-      fld.setText(v || undefined);
-      if(v){
-        var wdg = fld.acroField.getWidgets()[0], rc = wdg.getRectangle();
-        var size = Math.min(9.5, rc.height*0.72, (rc.width-4)/Math.max(font.widthOfTextAtSize(v,1),0.01));
-        fld.setFontSize(Math.max(5, Math.floor(size*10)/10));
-      }
-    });
-    Object.keys(data.btn).forEach(function(name){
-      var fld; try{ fld = f.getField(name); }catch(e){ console.warn('Veld ontbreekt', name); return; }
-      setButton(doc, fld, data.btn[name]);
-    });
-    f.updateFieldAppearances(font);
-    doc.setTitle('Werkgeversverklaring' + (data.text['Naam werknemer 3'] ? ' - ' + data.text['Naam werknemer 3'] : ''));
-    doc.setProducer('werkgeversverklaring.nl'); doc.setCreator('werkgeversverklaring.nl');
-    return doc.save();
-  }
-
   function fileName(){
-    var n = (form.querySelector('[data-pdf="Naam werknemer 3"]').value || '').trim()
-      .normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'');
-    return 'Werkgeversverklaring' + (n ? '-' + n : '') + '.pdf';
-  }
-
-  function download(bytes, name){
-    var blob = new Blob([bytes], {type:'application/pdf'});
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement('a'); a.href = url; a.download = name;
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function(){ URL.revokeObjectURL(url); }, 30000);
+    return W.pdfName(form.querySelector('[data-pdf="Naam werknemer 3"]').value);
   }
 
   var box = document.getElementById('check'), status = document.getElementById('status');
@@ -685,34 +487,42 @@ footer.site p{margin:0 0 6px}
     if(missing.length){
       box.className = 'notice warn'; box.hidden = false;
       box.innerHTML = '<strong>Nog niet compleet.</strong> De pdf is wel gedownload, maar deze velden zijn leeg:<ul>' +
-        missing.map(function(m){ return '<li>'+escapeHtml(m)+'</li>'; }).join('') + '</ul>';
+        missing.map(function(m){ return '<li>'+W.escapeHtml(m)+'</li>'; }).join('') + '</ul>';
     } else {
       box.className = 'notice ok'; box.hidden = false;
       box.innerHTML = '<strong>Klaar.</strong> Laat de werkgever de pdf controleren en ondertekenen.';
     }
     btn.disabled = true; status.textContent = 'Pdf wordt gemaakt…';
     try{
-      var bytes = await buildPdf(collect());
-      download(bytes, fileName());
+      W.download(await W.buildPdf(collect()), fileName());
       status.textContent = 'Pdf gedownload: ' + fileName();
     }catch(err){
       console.error(err);
       box.className = 'notice warn'; box.hidden = false;
-      box.innerHTML = '<strong>Er ging iets mis bij het maken van de pdf.</strong> ' + escapeHtml(err.message || String(err)) + ' Probeer het opnieuw of download het blanco model.';
+      box.innerHTML = '<strong>Er ging iets mis bij het maken van de pdf.</strong> ' + W.escapeHtml(err.message || String(err)) + ' Probeer het opnieuw of download het blanco model.';
       status.textContent = 'Maken van pdf mislukt.';
     }finally{ btn.disabled = false; }
+  });
+
+  // Blanco pdf met kantoorgegevens (alleen in de adviseursversie)
+  var blank = document.getElementById('download-blank');
+  if(blank) blank.addEventListener('click', async function(){
+    blank.disabled = true;
+    try{ W.download(await W.buildPdf(null), W.pdfName()); }
+    catch(err){ console.error(err); alert('Er ging iets mis bij het maken van de pdf.'); }
+    finally{ blank.disabled = false; }
   });
 
   document.getElementById('reset').addEventListener('click', function(){
     if(!confirm('Alle ingevulde gegevens wissen?')) return;
     form.reset(); applyConditions(); calcTotal(); box.hidden = true;
+    document.getElementById('datum-ond').value = today();
     form.querySelectorAll('.invalid').forEach(function(el){ el.classList.remove('invalid'); });
     status.textContent = 'Formulier leeggemaakt.';
   });
-
   form.addEventListener('input', function(e){ e.target.classList && e.target.classList.remove('invalid'); });
-  function escapeHtml(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 })();
 </script>
+<!--WGV-UI-END-->
 </body>
 </html>
